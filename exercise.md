@@ -8,7 +8,7 @@ Before starting this exercise, create a new branch called practice/[first name]
 
     *[your answer here]* Bad: "Addaed file" to vauge. Good: "Fixed formanting and updated instructions for accuracy and consistency" tells us exactly was was fixed.
 
-2. Commit your answer
+2. Commit your answer(Done)
 
 3. Notice in the changes window there is now an option called "publish branch". Press that button, then when it finishes open the repository on Github.
     1. Select the branches button. ![GitHub branch](assets/github_branch.png) Your branch should now be listed. 
