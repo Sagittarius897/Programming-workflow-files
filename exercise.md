@@ -20,7 +20,7 @@ Before starting this exercise, create a new branch called practice/[first name]
     2. Is where you are working on this file a clone of the repo? Why or why not? it is a clone of the repo, I had to use git clone to download a copy of the github repository onto my computer.
 6. Commit your answer to question 4.
 7. pull your practice/[first name] branch into this branch. (use either pull from in vscode or the command line.)
-
+(Done)
  ### Note:
 You may get an error that looks something like this:
 
@@ -36,7 +36,7 @@ __If you do, run "git config pull.rebase false" to use a merge, and then try aga
 7. After the pull, you should see your answer to question 1 in this document. 
 8. Go to the source control tab and open the graph section. You should see something that looks like this: ![git branch](assets/git_branch.png) 
    This shows the commits made in your practice/<first name> branch, which have now been added to your practice/<last name> branch. Why do you think git adds that history into a branch when merging? 
-    *Your answer*
+    *Your answer* I think git adds the commit histroy, so it can keep a record of what was added(changed), who chnaged it and why, and because of this, it makes it easy to track down bugs, understand certain changes our peers made.
 
 9.  Commit your answer to question 8, then push your branch.
 10. create a pull request from your branch to the main branch of your repo. (when choose the base branch, you will see two entries, one for [Your github name]/Programming-workflow-files, and one for ScoutingRobotics/Programming-workflow files. Make sure to choose your repository)
